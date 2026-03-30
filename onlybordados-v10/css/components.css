@@ -1,0 +1,206 @@
+/* ====== Typography — OnlyBordados v10 ====== */
+.font-display { font-family: var(--font-display); }
+.text-jade { color: var(--jade); }
+.text-gold { color: var(--gold-dark); }
+.text-muted { color: var(--text-muted); }
+.text-secondary { color: var(--text-secondary); }
+.text-white { color: var(--white); }
+
+.label-sm {
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--jade);
+    font-weight: 600;
+}
+.heading-xl {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1.05;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+}
+.heading-lg {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--text-primary);
+}
+.subtitle {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    color: var(--text-secondary);
+    line-height: 1.75;
+    font-weight: 400;
+}
+
+/* ====== Decorative Lines ====== */
+.jade-line { height: 2px; background: linear-gradient(90deg, transparent, var(--jade), transparent); }
+.jade-line-left { height: 2px; background: linear-gradient(90deg, var(--jade), transparent); }
+.gold-line { height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+/* ====== Glass Morphism ====== */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+.glass-strong {
+    background: var(--glass-strong);
+    backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255,255,255,0.75);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+.glass-dark {
+    background: var(--glass-dark-bg);
+    backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(0,168,107,0.15);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+}
+
+/* ====== Buttons ====== */
+.btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-size: 0.7rem; font-weight: 600;
+    letter-spacing: 0.25em; text-transform: uppercase;
+    padding: 1rem 2.5rem; border-radius: var(--radius-full);
+    transition: all 0.4s var(--ease-out);
+    position: relative; overflow: hidden;
+}
+.btn::before {
+    content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.6s;
+}
+.btn:hover::before { left: 100%; }
+
+.btn-jade {
+    background: var(--jade); color: var(--white);
+    box-shadow: 0 4px 20px rgba(0,168,107,0.3);
+}
+.btn-jade:hover {
+    background: var(--jade-dark); color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,168,107,0.35);
+}
+.btn-outline {
+    border: 1.5px solid rgba(0,168,107,0.4);
+    color: var(--jade);
+}
+.btn-outline:hover {
+    background: var(--jade-light);
+    border-color: var(--jade);
+    transform: translateY(-2px);
+}
+.btn-gold {
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+    color: var(--white);
+    box-shadow: 0 4px 20px rgba(200,169,81,0.3);
+}
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(200,169,81,0.4);
+}
+
+/* ====== Cards ====== */
+.card {
+    border-radius: var(--radius-lg); overflow: hidden;
+    transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out);
+}
+.card:hover {
+    transform: translateY(-8px) scale(1.005);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.1);
+}
+
+/* ====== Stat Cards ====== */
+.stat-card { border-radius: var(--radius-md); padding: 1.5rem; text-align: center; }
+.stat-value {
+    font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400; color: var(--jade);
+    font-variant-numeric: tabular-nums;
+}
+.stat-suffix { font-family: var(--font-display); font-size: 1.5rem; color: var(--jade); }
+.stat-label {
+    font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--text-muted); margin-top: 0.25rem; font-weight: 500;
+}
+
+/* ====== Tech Tags ====== */
+.tech-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 2rem; }
+.tech-tag {
+    font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--text-secondary); padding: 0.6rem 1.25rem; border-radius: var(--radius-full);
+    font-weight: 500;
+}
+
+/* ====== Filter Tabs ====== */
+.filter-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-bottom: 2.5rem; }
+.filter-tab {
+    padding: 0.5rem 1.25rem; border-radius: var(--radius-full);
+    font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+    transition: all 0.3s ease; border: 1px solid transparent;
+    color: var(--text-muted); font-weight: 500;
+}
+.filter-tab[aria-selected="true"] {
+    background: rgba(0,168,107,0.1);
+    border-color: rgba(0,168,107,0.3);
+    color: var(--jade);
+}
+.filter-tab:not([aria-selected="true"]):hover {
+    color: var(--text-secondary);
+    border-color: rgba(0,0,0,0.08);
+}
+
+/* ====== FAQ ====== */
+.faq-list { max-width: 48rem; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(0,0,0,0.06); overflow: hidden; }
+.faq-question {
+    width: 100%; text-align: left;
+    padding: 1.5rem 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    font-family: var(--font-body); font-size: 1rem; font-weight: 600;
+    color: var(--text-primary); transition: color 0.3s;
+}
+.faq-question:hover { color: var(--jade); }
+.faq-icon {
+    width: 28px; height: 28px; flex-shrink: 0;
+    border-radius: 50%; border: 1.5px solid rgba(0,168,107,0.3);
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s ease;
+}
+.faq-icon::before {
+    content: '+'; font-size: 1.1rem; color: var(--jade); font-weight: 400;
+    transition: transform 0.3s;
+}
+.faq-item.open .faq-icon { background: var(--jade-light); border-color: var(--jade); }
+.faq-item.open .faq-icon::before { content: '\2212'; }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s var(--ease-out), padding 0.3s; }
+.faq-item.open .faq-answer { max-height: 15rem; }
+.faq-answer p {
+    padding: 0 0 1.5rem;
+    font-size: 0.9rem; color: var(--text-secondary); line-height: 1.8;
+}
+
+/* ====== Value Section ====== */
+.value-section { border-radius: var(--radius-lg); padding: clamp(2.5rem, 5vw, 4rem); text-align: center; overflow: hidden; }
+.value-section h2 { color: var(--white); }
+.value-section p { color: rgba(255,255,255,0.6); }
+.shimmer { position: relative; overflow: hidden; }
+.shimmer::after {
+    content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    animation: shimmer 3s ease-in-out infinite;
+}
+@keyframes shimmer { 0%, 100% { left: -100%; } 50% { left: 100%; } }
+.pulse-jade { animation: pulseJade 2.5s ease-in-out infinite; }
+@keyframes pulseJade { 0%, 100% { box-shadow: 0 0 0 0 rgba(0,168,107,0.3); } 50% { box-shadow: 0 0 0 12px rgba(0,168,107,0); } }
+
+/* ====== Hero Proof Bar ====== */
+.hero-proof {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 0.5rem 1.25rem; margin-top: 2rem;
+    font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--text-muted); font-weight: 500;
+}
+.hero-proof-divider { color: var(--jade); opacity: 0.4; }

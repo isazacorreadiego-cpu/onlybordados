@@ -1,0 +1,22 @@
+{
+    "name": "OnlyBordados Medellín",
+    "short_name": "OnlyBordados",
+    "description": "Bordados industriales computarizados en Medellín. Logos, uniformes, gorras, marquillas y parches.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#F8F6F3",
+    "theme_color": "#00A86B",
+    "lang": "es-CO",
+    "icons": [
+        {
+            "src": "img/favicons/favicon-32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "img/favicons/apple-touch-icon.png",
+            "sizes": "180x180",
+            "type": "image/png"
+        }
+    ]
+}

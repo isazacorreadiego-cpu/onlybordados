@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://onlybordados.com/</loc>
+        <lastmod>2026-03-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <!-- Logos -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/logos/logo-hero.webp</image:loc>
+            <image:title>OnlyBordados Medellín — Bordados industriales</image:title>
+            <image:caption>Servicio de bordado computarizado en Medellín, Colombia</image:caption>
+            <image:geo_location>Medellín, Antioquia, Colombia</image:geo_location>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/og-cover.jpg</image:loc>
+            <image:title>OnlyBordados — Bordados de alta calidad</image:title>
+        </image:image>
+        <!-- Portafolio: Gorras -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/gorra-academia.webp</image:loc>
+            <image:title>Gorra bordada institucional academia de seguridad</image:title>
+            <image:geo_location>Medellín, Antioquia, Colombia</image:geo_location>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/gorra-instructor.webp</image:loc>
+            <image:title>Gorra personalizada bordado posterior instructor</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/gorra-unp.webp</image:loc>
+            <image:title>Gorra institucional bordada UNP Colombia</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/gorra-bandera.webp</image:loc>
+            <image:title>Gorra bordado lateral bandera Colombia</image:title>
+        </image:image>
+        <!-- Portafolio: Marquillas -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/marquilla-napoleon.webp</image:loc>
+            <image:title>Marquilla bordada Napoleon Gold Mine</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/marquilla-brigadista.webp</image:loc>
+            <image:title>Marquilla bordada brigadista identificación</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/marquilla-martinez.webp</image:loc>
+            <image:title>Marquilla bordada identificación personal</image:title>
+        </image:image>
+        <!-- Portafolio: Logos -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/bordado-barbershop.webp</image:loc>
+            <image:title>Logo bordado The Big Barber Shop Medellín</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/bordado-kokonut.webp</image:loc>
+            <image:title>Logo dorado bordado Kokonut Cocina</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/bordado-sambombi.webp</image:loc>
+            <image:title>Logo bordado Sambombi Bistró Local</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/bordado-kaime.webp</image:loc>
+            <image:title>Bordado elegante Kaime</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/escudo-benedikta.webp</image:loc>
+            <image:title>Escudo institucional bordado Benedikta Zur Nieden</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/escudo-santodomingo.webp</image:loc>
+            <image:title>Escudo escolar bordado Santo Domingo de Guzmán</image:title>
+        </image:image>
+        <!-- Portafolio: Camisetas y Polos -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/polo-alcaldia.webp</image:loc>
+            <image:title>Polo institucional bordado Alcaldía de Medellín</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/polo-enviaseo.webp</image:loc>
+            <image:title>Dotación corporativa bordada Enviaseo</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/camisas-produccion.webp</image:loc>
+            <image:title>Producción en serie camisas bordadas Medellín</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://onlybordados.com/img/portafolio/full/camisetas-monastery.webp</image:loc>
+            <image:title>Camisetas premium bordadas Monastery Couture</image:title>
+        </image:image>
+        <!-- Maquinaria -->
+        <image:image>
+            <image:loc>https://onlybordados.com/img/maquina-tajima.webp</image:loc>
+            <image:title>Máquina bordadora Tajima multi-cabezal computarizada</image:title>
+            <image:geo_location>Medellín, Antioquia, Colombia</image:geo_location>
+        </image:image>
+    </url>
+</urlset>

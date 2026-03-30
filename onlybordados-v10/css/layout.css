@@ -1,0 +1,44 @@
+/* ====== Layout — OnlyBordados v10 ====== */
+
+/* Containers */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+.container-wide { max-width: 1400px; margin: 0 auto; }
+.container-narrow { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Utilities */
+.text-center { text-align: center; }
+.relative { position: relative; }
+.z-10 { position: relative; z-index: 10; }
+
+/* Sections */
+.section { padding: 6rem 0; }
+.section-lg { padding: 7rem 0; }
+
+/* Section Headers */
+.section-header { margin-bottom: 3rem; }
+.section-label { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+.section-label-line { width: 2.5rem; height: 2px; background: var(--jade); }
+
+/* Authority Grid */
+.authority-grid { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 1024px) { .authority-grid { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+
+/* Stats Grid */
+.stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+
+/* Services Grid */
+.services-grid { display: grid; gap: 2rem; }
+@media (min-width: 768px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* Footer Grid */
+.footer-grid { display: grid; gap: 3rem; }
+@media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(3, 1fr); gap: 4rem; } }
+
+/* Marble Background */
+.marble-bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;
+    background:
+        radial-gradient(ellipse 120% 60% at 15% 20%, rgba(200,195,188,0.18) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 150% at 85% 75%, rgba(195,189,180,0.12) 0%, transparent 45%),
+        radial-gradient(ellipse 100% 100% at 30% 40%, #FDFCFA 0%, #F8F5F0 40%, #F3EFE9 70%, #EDE9E2 100%);
+}

@@ -1,0 +1,25 @@
+# ============================================
+# robots.txt — OnlyBordados Medellín v10
+# https://onlybordados.com/robots.txt
+# ============================================
+
+User-agent: *
+Allow: /
+Allow: /img/
+Allow: /css/
+Allow: /js/
+Disallow: /data/
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /img/
+
+# Sitemap
+Sitemap: https://onlybordados.com/sitemap.xml
+
+# Crawl delay
+User-agent: Bingbot
+Crawl-delay: 5

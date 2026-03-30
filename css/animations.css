@@ -1,0 +1,31 @@
+/* ====== Scroll Animations ====== */
+.fade-up {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s var(--ease-out);
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+.fade-right {
+    opacity: 0; transform: translateX(-30px);
+    transition: opacity 0.8s ease, transform 0.8s var(--ease-out);
+}
+.fade-right.visible { opacity: 1; transform: translateX(0); }
+.fade-left {
+    opacity: 0; transform: translateX(30px);
+    transition: opacity 0.8s ease, transform 0.8s var(--ease-out);
+}
+.fade-left.visible { opacity: 1; transform: translateX(0); }
+.zoom-in {
+    opacity: 0; transform: scale(0.9);
+    transition: opacity 1s ease, transform 1s var(--ease-out);
+}
+.zoom-in.visible { opacity: 1; transform: scale(1); }
+
+/* Stagger delays */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+.delay-6 { transition-delay: 0.6s; }
+.delay-7 { transition-delay: 0.7s; }
+.delay-8 { transition-delay: 0.8s; }
